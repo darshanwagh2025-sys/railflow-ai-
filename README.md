@@ -151,7 +151,7 @@ pyttsx3
 ## 👨‍💼 Developed By
 
 **darshan wagh**
-🎓 B.Tech CSE | AI & Computer Vision Enthusiast | Machine Learning & Deep Learning
+🎓 B.Tech CSE | AI & Computer Vision Enthusiast | Machine Learning & Deep Learning.
 
 
 ---
